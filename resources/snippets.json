@@ -556,5 +556,11 @@
     "description": "Removes the browse button from the search bar.",
     "code": ".main-globalNav-browseButtonWrapper { display: none !important }",
     "preview": "resources/assets/snippets/remove-browse.png"
+  },
+  {
+    "title": "Hazy FullScreen Borders Fix",
+    "description": "Fixes Hazy theme borders in fullscreen by aligning them with the screen edges.",
+    "code": "html.fullscreen .Root {    --panel-gap: 0px !important; } html.fullscreen .Root__top-container {     padding: 0 !important;    padding-top: 0 !important;    gap: 0 !important; } html.fullscreen .Root__cinema-view {    grid-area: 1 / 1 / -1 / -1 !important;    height: 100vh !important;    width: 100vw !important;    margin: 0 !important;    border-radius: 0 !important; } html.fullscreen .Root__cinema-view > div {     border-radius: 0 !important; }",
+    "preview": "resources/assets/snippets/Fullscreen_Fixed_Borders.png"
   }
 ]
