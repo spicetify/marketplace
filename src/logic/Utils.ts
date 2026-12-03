@@ -480,8 +480,9 @@ const ensureContrast = (fgHex: string, bgHexes: string[], minRatio: number): str
     let adjusted = Chroma(fgHex);
     for (let i = 0; i < 12; i++) {
       adjusted = preferLight ? adjusted.brighten(0.4) : adjusted.darken(0.4);
-      if (minContrast(adjusted) >= minRatio) {
-        return adjusted.hex().substring(1);
+      const candidateHex = adjusted.hex().substring(1);
+      if (minContrast(candidateHex) >= minRatio) {
+        return candidateHex;
       }
     }
     return bestHex;
