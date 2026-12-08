@@ -570,7 +570,23 @@ export const initAlbumArtBasedColor = (scheme: ColourScheme) => {
         newScheme.button = ensureContrast(newScheme.button, textSurfaces, 3.0);
       }
       if (newScheme["button-disabled"] && newScheme.button) {
-        newScheme["button-disabled"] = Chroma.mix(bgHex, newScheme.button, 0.35).hex().substring(1);
+        let disabledMix = 0.35;
+        let disabledBg = Chroma.mix(bgHex, newScheme.button, disabledMix).hex().substring(1);
+        if (newScheme.text) {
+          let bestBg = disabledBg;
+          let bestContrast = Chroma.contrast(newScheme.text, disabledBg);
+          while (bestContrast < 4.5 && disabledMix > 0) {
+            disabledMix = Math.max(0, +(disabledMix - 0.05).toFixed(2));
+            const candidateBg = Chroma.mix(bgHex, newScheme.button, disabledMix).hex().substring(1);
+            const contrast = Chroma.contrast(newScheme.text, candidateBg);
+            if (contrast > bestContrast) {
+              bestContrast = contrast;
+              bestBg = candidateBg;
+            }
+          }
+          disabledBg = bestBg;
+        }
+        newScheme["button-disabled"] = disabledBg;
       }
     }
     injectColourScheme(newScheme as ColourScheme);
