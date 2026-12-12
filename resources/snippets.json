@@ -556,5 +556,11 @@
     "description": "Removes the browse button from the search bar.",
     "code": ".main-globalNav-browseButtonWrapper { display: none !important }",
     "preview": "resources/assets/snippets/remove-browse.png"
+  },
+  {
+    "title": "Hide Update Notifications",
+    "description": "Hides the \"Update Spotify now\" banner, profile menu item, and avatar notification dot. Cosmetic only: it does not block updates.",
+    "code": "/* Update banner */\n.main-notificationBanner-banner,\ndiv[data-testid=\"notification-banner\"],\n.encore-announcement-banner,\n.main-topBar-topbarContentRight button[aria-label*=\"Update\"] {\n  display: none !important;\n}\n\n/* \"Update Spotify now\" item in the profile menu */\nbutton.main-contextMenu-menuItemButton[aria-label*=\"Update\"] {\n  display: none !important;\n}\n\n#context-menu button[role=\"menuitem\"]:has(a[href*=\"update\"]) {\n  display: none !important;\n}\n\n/* Notification dot on the profile avatar */\n.main-userWidget-notificationIndicator,\nbutton[data-testid=\"user-widget-link\"] span[aria-label*=\"notification\"] {\n  display: none !important;\n}",
+    "preview": "resources/assets/snippets/hide-update-notifications.png"
   }
 ]
