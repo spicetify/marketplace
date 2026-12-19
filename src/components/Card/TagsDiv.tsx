@@ -51,7 +51,7 @@ const TagsDiv = (props: { tags: string[]; showTags: boolean }) => {
   let extraTags: string[] = [];
   // If there are more than one extra tags, slice them and add an expand button
   if (baseTags.length - MAX_TAGS > 1) {
-    extraTags = props.tags.slice(MAX_TAGS);
+    extraTags = baseTags.slice(MAX_TAGS);
     baseTags = baseTags.slice(0, MAX_TAGS);
   }
 
