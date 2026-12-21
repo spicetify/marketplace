@@ -15,10 +15,7 @@ const TagsDiv = (props: { tags: string[]; showTags: boolean }) => {
   };
 
   const generateTags = (tags: string[]) => {
-    // Stop duplicate tags from appearing
-    const uniqueTags = tags.filter((item, pos, arr) => arr.indexOf(item) === pos);
-
-    return uniqueTags.map((tag) =>
+    return tags.map((tag) =>
       React.createElement(
         "li",
         {
@@ -32,8 +29,10 @@ const TagsDiv = (props: { tags: string[]; showTags: boolean }) => {
   };
   // Render tags if enabled. Always render external JS and archived tags
   const visibleTags = (props.tags ?? []).filter((tag) => props.showTags || tag === t("grid.externalJS") || tag === t("grid.archived"));
+  // Stop duplicate tags from appearing, also across the "..." split
+  const uniqueTags = visibleTags.filter((item, pos, arr) => arr.indexOf(item) === pos);
   // Sort tags so that externalJS and archived tags come first
-  let baseTags = visibleTags.sort((a) => (a === t("grid.externalJS") || a === t("grid.archived") ? -1 : 1));
+  let baseTags = uniqueTags.sort((a) => (a === t("grid.externalJS") || a === t("grid.archived") ? -1 : 1));
   let extraTags: string[] = [];
   // If there are more than one extra tags, slice them and add an expand button
   if (baseTags.length - MAX_TAGS > 1) {
