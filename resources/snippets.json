@@ -338,7 +338,7 @@
   {
     "title": "Hide lyrics button",
     "description": "Hides the lyrics button in the playbar",
-    "code": ".main-nowPlayingBar-lyricsButton[data-testid='lyrics-button'] { display: none !important; }",
+    "code": "[data-testid='lyrics-button'] { display: none !important; }",
     "preview": "resources/assets/snippets/hide-lyrics-button.png"
   },
   {
@@ -380,7 +380,7 @@
   {
     "title": "Hide Friend Activity Button",
     "description": "Hides the Friend Activity button",
-    "code": "[aria-label='Friend Activity'] {display:none!important;}",
+    "code": "[aria-label='Friend Activity'], button[aria-label='Listening activity'] {display:none!important;}",
     "preview": "resources/assets/snippets/hide-friend-activity-button.png"
   },
   {
@@ -512,7 +512,7 @@
   {
     "title": "Hide 'Scroll through previews'",
     "description": "Hides the 'Scroll through previews of tracks' button from albums/playlists",
-    "code": ".main-actionBar-exploreButton { display: none !important; }",
+    "code": ".main-actionBar-exploreButton, [data-testid='watch-feed-entity-button'] { display: none !important; }",
     "preview": "resources/assets/snippets/hide-scroll-through-previews.png"
   },
   {
