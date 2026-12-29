@@ -556,5 +556,11 @@
     "description": "Removes the browse button from the search bar.",
     "code": ".main-globalNav-browseButtonWrapper { display: none !important }",
     "preview": "resources/assets/snippets/remove-browse.png"
-  }
+  },
+  {
+    "title": "Hide Lyrics Preview",
+    "description": "Hides 'Lyrics preview' from the right sidebar (liquid lyrics too!)",
+    "code": ".Root__right-sidebar-peekContent div[data-testid=\"lyrics-npv-section\"], .Root__right-sidebar-peekContent [data-testid=\"lyrics-psv-section\"] { display: none !important; } #liquid-lyrics-sidebar-card { display: none !important; }",
+    "preview": "resources/assets/snippets/Hide-Lyrics-Preview.png"
+}
 ]
