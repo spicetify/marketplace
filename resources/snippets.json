@@ -556,5 +556,11 @@
     "description": "Removes the browse button from the search bar.",
     "code": ".main-globalNav-browseButtonWrapper { display: none !important }",
     "preview": "resources/assets/snippets/remove-browse.png"
+  },
+  {
+    "title": "Hide Now Playing Credits",
+    "description": "Hides the Credits section in Spotify's Now Playing view while keeping other sections visible.",
+    "code": "section.iHJ6_yPvPOWhaNcXElNZ:has(>.lA07rvvLfnD_3yCRTsq9>.cYpycwKcTXHdtu4sNc6i>h2){display:none!important;}",
+    "preview": "resources/assets/snippets/hide-now-playing-credits.png"
   }
 ]
