@@ -92,6 +92,9 @@
       "addCSS": "Adicionar CSS",
       "search": "Buscar",
       "installed": "Instalado",
+      "nothingInstalled": "Você ainda não instalou nada. Explore as abas Extensões, Temas, Snippets e Aplicativos para começar.",
+      "noInstalledMatches": "Nenhum dos seus itens instalados corresponde a essa busca.",
+      "storageUnreadable": "O Marketplace não conseguiu ler os dados salvos. Recarregue o Spotify para tentar de novo.",
       "lastUpdated": "Última atualização {{val, datetime}}",
       "externalJS": "JS externo",
       "archived": "arquivado",
@@ -127,7 +130,9 @@
       "markdownParsingError": "Erro ao processar markdown (HTTP {{status}})",
       "noReadmeFile": "Nenhum README foi encontrado",
       "themeInstallationError": "Ocorreu um erro ao instalar o tema",
-      "extensionInstallationError": "Ocorreu um erro ao instalar a extensão"
+      "extensionInstallationError": "Ocorreu um erro ao instalar a extensão",
+      "marketplaceOperationError": "O Marketplace não conseguiu concluir esta operação",
+      "storageUnreadable": "O Marketplace não conseguiu ler os dados salvos, então suas extensões e temas não foram carregados"
     }
   }
 }

@@ -5,6 +5,7 @@
       "optionsHeading": "Options",
       "starCountLabel": "Nombres d’étoiles",
       "tagsLabel": "Tags",
+      "showArchived": "Afficher les dépôts archivés",
       "devToolsLabel": "Outils pour les développeurs de thèmes",
       "hideInstalledLabel": "Masquer ceux étant installés lors de la navigation",
       "colourShiftLabel": "Changer de couleur chaque minutes",
@@ -34,6 +35,7 @@
     },
     "snippets": {
       "addTitle": "Ajouter Bribe",
+      "duplicateName": "Ce nom est déjà pris !",
       "editTitle": "Éditer Bribe",
       "viewTitle": "Voir Bribe",
       "customCSS": "CSS personnalisé",
@@ -57,6 +59,7 @@
     "backupModal": {
       "title": "Sauvegarder/Restaurer",
       "settingsCopied": "Réglages copiés dans le presse-papier",
+      "settingsSaved": "Réglages enregistrés dans un fichier",
       "noDataPasted": "Aucune donnée collée",
       "invalidJSON": "JSON invalide",
       "inputLabel": "Réglages du Marché",
@@ -73,14 +76,28 @@
       "colorIniEditorPlaceholder": "[nom-de-votre-schéma-de-couleur]",
       "invalidCSS": "CSS invalide"
     },
+    "updateModal": {
+      "title": "Mettre à jour le Marché",
+      "description": "Mettez à jour le Marché Spicetify pour recevoir les nouvelles fonctionnalités et les corrections de bugs.",
+      "currentVersion": "Version actuelle : {{version}}",
+      "latestVersion": "Dernière version : {{version}}",
+      "whatsChanged": "Nouveautés",
+      "seeChangelog": "Voir le journal des modifications",
+      "howToUpgrade": "Comment mettre à jour",
+      "viewGuide": "Voir le guide"
+    },
     "grid": {
       "spicetifyMarketplace": "Marché Spicetify",
       "newUpdate": "Nouvelle mise à jour",
       "addCSS": "Ajouter CSS",
       "search": "Rechercher",
       "installed": "Installé",
+      "nothingInstalled": "Vous n’avez encore rien installé. Parcourez les onglets Extensions, Thèmes, Bribes et Applications pour commencer.",
+      "noInstalledMatches": "Aucun de vos éléments installés ne correspond à cette recherche.",
+      "storageUnreadable": "Le Marché n’a pas pu lire ses données enregistrées. Rechargez Spotify pour réessayer.",
       "lastUpdated": "Dernière mise à jour {{val, datetime}}",
       "externalJS": "JS externe",
+      "archived": "archivé",
       "dark": "sombre",
       "light": "clair",
       "sort": {
@@ -105,6 +122,17 @@
     "save": "Enregistrer",
     "colour_one": "couleur",
     "colour_other": "couleurs",
-    "favourite": "favoris"
+    "favourite": "favoris",
+    "notifications": {
+      "wrongLocalTheme": "Veuillez définir current_theme sur 'marketplace' dans config-xpui.ini pour installer des thèmes depuis le Marché",
+      "tooManyRequests": "Trop de requêtes, patientez un peu",
+      "noCdnConnection": "Le Marché ne parvient pas à se connecter au CDN. Veuillez vérifier votre configuration Internet",
+      "markdownParsingError": "Erreur lors de l’analyse du markdown (HTTP {{status}})",
+      "noReadmeFile": "Aucun README n’a été trouvé",
+      "themeInstallationError": "Une erreur est survenue lors de l’installation du thème",
+      "extensionInstallationError": "Une erreur est survenue lors de l’installation de l’extension",
+      "marketplaceOperationError": "Le Marché n’a pas pu terminer cette opération",
+      "storageUnreadable": "Le Marché n’a pas pu lire ses données enregistrées, vos extensions et thèmes n’ont donc pas été chargés"
+    }
   }
 }
